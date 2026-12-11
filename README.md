@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **Ini adalah FORK dari [KosmGit/hermes-officecraft](https://github.com/KosmGit/hermes-officecraft).**
+> Project asli dan seluruh credit atas Officecraft adalah milik **Kosm ([KosmGit](https://github.com/KosmGit))** — repo ini bukan project sendiri.
+> Fork ini di-maintain oleh **mufqimuf** hanya untuk kompatibilitas **Hermes Agent >= 1.0** (manifest `requires_hermes` di-relax; commit pertama fork hanya perubahan itu).
+> Lisensi tetap **MIT**, credit ke Kosm tidak diubah. Untuk fitur lengkap dan versi resmi, silakan gunakan [repo asli](https://github.com/KosmGit/hermes-officecraft) (butuh Hermes 0.23–0.26).
+
 <div align="center">
 
 <img src="docs/images/banner.png" alt="Officecraft: the pixel-art office and kanban control room for Hermes Agent. An isometric office where agents work at the desks of their projects or rest in the common room." width="100%">
@@ -11,6 +17,16 @@
 </div>
 
 <br>
+
+# Officecraft — pixel-art office & kanban control room for Hermes Agent
+
+**Original project: [KosmGit/hermes-officecraft](https://github.com/KosmGit/hermes-officecraft) by Kosm ([KosmGit](https://github.com/KosmGit)). This repository is a fork maintained by mufqimuf.**
+
+## Upstream
+
+- **Repo asli:** https://github.com/KosmGit/hermes-officecraft — author: **Kosm (KosmGit)**, lisensi MIT.
+- Perubahan di fork ini dibuat **seminimal mungkin**: hanya README ini (rebrand sebagai fork) dan relax `requires_hermes` di manifest agar bisa dipasang di Hermes Agent >= 1.0.
+- Kalau kamu mau **fitur lengkap / versi resmi**, pakai [repo asli](https://github.com/KosmGit/hermes-officecraft) — versi resmi ditargetkan untuk **Hermes 0.23–0.26** (lihat badge versi di bawah).
 
 Officecraft draws your [Hermes Agent](https://github.com/NousResearch/hermes-agent) profiles as people in an isometric office, one island per kanban board. At a glance you see who is working, who went silent, who is queued behind a colleague, which cards are blocked and waiting for you, and whether the gateway, messaging and scheduled jobs are healthy. Then you act on it from the same page.
 
